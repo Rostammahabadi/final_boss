@@ -13,17 +13,17 @@ Works with any agent harness that supports the [`SKILL.md` agent-skills standard
 ### Recommended: skills CLI
 
 ```bash
-npx skills add YOUR_USERNAME/final-boss
+npx skills add Rostammahabadi/final_boss
 ```
 
-The [skills CLI](https://github.com/vercel-labs/skills) detects your installed agents (Claude Code, Codex, Cursor, and others) and installs into each. GitHub CLI users can equivalently run `gh skill install YOUR_USERNAME/final-boss` (gh v2.90+).
+The [skills CLI](https://github.com/vercel-labs/skills) detects your installed agents (Claude Code, Codex, Cursor, and others) and installs into each. GitHub CLI users can equivalently run `gh skill install Rostammahabadi/final_boss` (gh v2.90+).
 
 ### Clone + install script
 
 Covers Hermes as well, which the skills CLI doesn't target:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/final-boss.git && cd final-boss && ./install.sh
+git clone https://github.com/Rostammahabadi/final_boss.git && cd final_boss && ./install.sh
 ```
 
 `install.sh` auto-detects which harnesses you have installed and copies the skill into each. Or target one explicitly:
@@ -55,7 +55,7 @@ mkdir -p ~/.hermes/skills && cp -R skills/final-boss ~/.hermes/skills/
 Hermes can also install straight from a URL:
 
 ```bash
-hermes skills install https://raw.githubusercontent.com/YOUR_USERNAME/final-boss/main/skills/final-boss/SKILL.md
+hermes skills install https://raw.githubusercontent.com/Rostammahabadi/final_boss/main/skills/final-boss/SKILL.md
 ```
 
 ### Per-project install
