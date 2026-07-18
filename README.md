@@ -10,7 +10,17 @@ Works with any agent harness that supports the [`SKILL.md` agent-skills standard
 
 ## Install
 
-### One-liner (all harnesses)
+### Recommended: skills CLI
+
+```bash
+npx skills add YOUR_USERNAME/final-boss
+```
+
+The [skills CLI](https://github.com/vercel-labs/skills) detects your installed agents (Claude Code, Codex, Cursor, and others) and installs into each. GitHub CLI users can equivalently run `gh skill install YOUR_USERNAME/final-boss` (gh v2.90+).
+
+### Clone + install script
+
+Covers Hermes as well, which the skills CLI doesn't target:
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/final-boss.git && cd final-boss && ./install.sh
